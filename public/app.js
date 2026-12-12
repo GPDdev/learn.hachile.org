@@ -260,7 +260,7 @@ async function home(seq) {
     status + '</div><h1>今天，想学点什么？</h1>' + intro + '</div>' +
     link('/sample/rings', '<i>' + icon('play') + '</i> 观看土星环示例课', 'hero-preview') +
     '</section><section class="section" id="samples"><div class="section-head"><div><h2>示例课程</h2><p>' +
-    (session.preview ? '三堂课程均可直接播放。账号注册、个人创作和积分充值尚未开放。' : '先看一堂课，了解配音动画的讲解方式。') +
+    (session.preview ? '三堂课程均可直接播放。账号注册、个人创作和积分充值尚未开放。示例课含 AI 生成内容，请对照教材核实。' : '先看一堂课，了解配音动画的讲解方式。') +
     '</p></div></div><div class="cards">' +
     samples.map(sampleCard).join('') +
     '</div></section>' +
@@ -342,7 +342,7 @@ function watchLayout(title, summary, video, chapters, extra, aside) {
     heading(title, summary) +
     '<div class="work-grid"><div class="panel"><video class="player" controls playsinline preload="metadata" ' +
     video +
-    '></video><div class="player-info">' +
+    '></video><div class="player-info"><p>本课含 AI 生成内容，知识点请对照原始资料核实。<a href="/terms.html" style="text-decoration:underline">使用说明</a></p>' +
     extra +
     '</div></div><aside class="panel"><h2>课程章节</h2><ol class="outline">' +
     chapters.map((s) => '<li>' + h(s) + '</li>').join('') +
